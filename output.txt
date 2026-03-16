@@ -1,0 +1,9 @@
+Figure with max area:
+  File: data/input02.txt
+  Figure: Circle, area = 1963.4954084936207
+
+Figure with max perimeter:
+  File: data/input02.txt
+  Figure: Circle, perimeter = 157.07963267948966
+
+Process finished with exit code 0
